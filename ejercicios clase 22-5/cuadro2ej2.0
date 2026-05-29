@@ -1,0 +1,12 @@
+Algoritmo cuadro2
+		definir lado,columnas,filas como entero
+		escribir " introduzca la longitud del lado "
+		leer lado 
+		para filas <- 1 Hasta lado Hacer
+			para columnas <-1 Hasta lado Hacer
+				escribir "*" Sin Saltar
+			FinPara
+			escribir""
+		FinPara
+		
+FinAlgoritmo
